@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Publicar no GitHub Pages
 
 on:
   push:
@@ -30,7 +30,7 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Correct for both <user>.github.io/<repo>/ and a custom domain.
+          # Correto tanto para <utilizador>.github.io/<repositório>/ como para um domínio próprio.
           SITE: ${{ steps.pages.outputs.origin }}
           BASE: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v3

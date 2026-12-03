@@ -2,7 +2,7 @@
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Carousel from '../components/Carousel.astro';
-import { topics } from '../data/portfolio';
+import { topics, totalImagens } from '../data/portfolio';
 import hero from '../assets/hero.jpg';
 
 const year = new Date().getFullYear();
@@ -23,7 +23,7 @@ const year = new Date().getFullYear();
 
   <main id="topo">
     <section class="hero">
-      <Image src={hero} alt="" class="hero-bg" widths={[640]} loading="eager" aria-hidden="true" />
+      <Image src={hero} alt="" class="hero-bg" widths={[960, 1600]} sizes="100vw" loading="eager" aria-hidden="true" />
       <div class="hero-inner">
         <p class="eyebrow">Catering &amp; Decoração</p>
         <h1>Narcisu's</h1>
@@ -56,6 +56,7 @@ const year = new Date().getFullYear();
     <section id="portfolio" class="portfolio">
       <div class="wrap">
         <h2>Portfólio</h2>
+        <p class="lead">{totalImagens} fotografias de eventos que preparámos ao longo dos anos.</p>
         {topics.map((t) => <Carousel {...t} />)}
       </div>
     </section>
@@ -65,7 +66,6 @@ const year = new Date().getFullYear();
         <h2>Contactos</h2>
         <p>Apesar da pausa, continuamos contactáveis.</p>
         <dl>
-          <div><dt>E-mail</dt><dd><a href="mailto:geral@narcisus.pt">geral@narcisus.pt</a></dd></div>
           <div><dt>Telemóvel</dt><dd><a href="tel:+351967422205">967 422 205</a> <small>(Maria do Céu Vicente)</small></dd></div>
         </dl>
         <p class="social">
@@ -76,7 +76,7 @@ const year = new Date().getFullYear();
     </section>
   </main>
 
-  <footer class="site-footer">© {year} Narcisu's — marca registada.</footer>
+  <footer class="site-footer"><span class="script">Narcisu's</span> © {year} — marca registada.</footer>
 
   <dialog class="lightbox" data-lightbox aria-label="Imagem ampliada">
     <form method="dialog"><button class="close" aria-label="Fechar">×</button></form>
@@ -87,7 +87,7 @@ const year = new Date().getFullYear();
     document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((c) => {
       const track = c.querySelector<HTMLElement>('[data-track]')!;
       const slides = Array.from(track.children) as HTMLElement[];
-      const dots = Array.from(c.querySelectorAll<HTMLElement>('[data-dots] span'));
+      const bar = c.querySelector<HTMLElement>('[data-bar]')!;
       const step = () => (slides[0]?.getBoundingClientRect().width ?? 300) + 16;
       const go = (dir: number) => {
         const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
@@ -102,8 +102,10 @@ const year = new Date().getFullYear();
         if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
       });
       const update = () => {
-        const i = Math.round(track.scrollLeft / step());
-        dots.forEach((d, k) => d.classList.toggle('on', k === Math.min(i, dots.length - 1)));
+        const max = track.scrollWidth - track.clientWidth;
+        const visivel = track.clientWidth / track.scrollWidth;
+        bar.style.width = `${Math.max(visivel, 0.06) * 100}%`;
+        bar.style.marginLeft = `${max > 0 ? (track.scrollLeft / max) * (1 - Math.max(visivel, 0.06)) * 100 : 0}%`;
       };
       track.addEventListener('scroll', update, { passive: true });
       update();
@@ -114,7 +116,7 @@ const year = new Date().getFullYear();
     document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) =>
       b.addEventListener('click', () => {
         const img = b.querySelector('img')!;
-        big.src = img.currentSrc || img.src;
+        big.src = b.dataset.full || img.currentSrc || img.src;
         big.alt = img.alt;
         box.showModal();
       }),
