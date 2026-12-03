@@ -16,3 +16,4 @@
 
 - O nome "Narcisu's" usa a fonte manuscrita Allura (variável CSS `--script`), a imitar o logótipo.
 - Novas fotografias entram em `src/assets/galeria/<tema>/` e são registadas em `src/data/galeria.json`.
+- Todas as fotografias da galeria levam a marca de água "Narcisu's". Aplicar a cada fotografia nova, uma única vez: `python3 scripts/marca-dagua.py <ficheiro>`.
