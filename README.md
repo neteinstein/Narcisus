@@ -17,7 +17,11 @@ npm run build    # resultado em dist/
 - `src/data/galeria.json`: temas, ordem das fotografias e textos alternativos
 - `src/assets/galeria/<tema>/NN.jpg`: fotografias do portfólio, convertidas para WebP no build
 
-Para acrescentar uma fotografia, coloque `NN.jpg` na pasta do tema e acrescente a entrada correspondente (`file` e `alt`) em `src/data/galeria.json`.
+Para acrescentar uma fotografia:
+
+1. Coloque `NN.jpg` na pasta do tema.
+2. Aplique a marca de água (uma única vez): `python3 scripts/marca-dagua.py src/assets/galeria/<tema>/NN.jpg` (requer `npm install` e Pillow).
+3. Acrescente a entrada correspondente (`file` e `alt`) em `src/data/galeria.json`.
 
 ## Publicação
 
