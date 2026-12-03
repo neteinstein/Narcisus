@@ -1,27 +1,31 @@
 # Narcisu's
 
-Site of Narcisu's, a catering and decoration brand (activity currently paused), built with [Astro](https://astro.build).
+Site da Narcisu's, marca de catering e decoração de eventos (atividade temporariamente em pausa), feito com [Astro](https://astro.build).
 
-## Development
+## Desenvolvimento
 
 ```bash
 npm install
 npm run dev      # http://localhost:4321
-npm run build    # output in dist/
+npm run build    # resultado em dist/
 ```
 
-## Structure
+## Estrutura
 
-- `src/pages/index.astro`: the single page (hero, about, portfolio, contacts)
-- `src/components/Carousel.astro`: one carousel per portfolio topic
-- `src/data/portfolio.ts`: topics, their images and alt texts
-- `src/assets/portfolio/<topic>/NN.jpg`: portfolio photos, optimised to WebP at build time
+- `src/pages/index.astro`: a página única (início, sobre nós, portfólio, contactos)
+- `src/components/Carousel.astro`: um carrossel por tema do portfólio, com vista ampliada
+- `src/data/galeria.json`: temas, ordem das fotografias e textos alternativos
+- `src/assets/galeria/<tema>/NN.jpg`: fotografias do portfólio, convertidas para WebP no build
 
-To add a photo, drop `NN.jpg` into a topic folder and add its alt text to the matching list in `src/data/portfolio.ts`.
+Para acrescentar uma fotografia, coloque `NN.jpg` na pasta do tema e acrescente a entrada correspondente (`file` e `alt`) em `src/data/galeria.json`.
 
-## Deployment
+## Publicação
 
-`.github/workflows/deploy.yml` builds and deploys to GitHub Pages on every push to `main`.
-One-time setup: **Settings → Pages → Source: GitHub Actions**. The base path is taken from
-`actions/configure-pages`, so it works on `<user>.github.io/<repo>/` and on a custom domain
-(e.g. `www.narcisus.pt`, configured under Settings → Pages → Custom domain).
+O workflow `.github/workflows/deploy.yml` faz o build e publica no GitHub Pages a cada push para `main`.
+Configuração única: **Settings → Pages → Source: GitHub Actions**. O caminho base vem de
+`actions/configure-pages`, por isso funciona tanto em `<utilizador>.github.io/<repositório>/`
+como num domínio próprio (p. ex. `www.narcisus.pt`, em Settings → Pages → Custom domain).
+
+## Regras
+
+Ver [AGENTS.md](AGENTS.md).

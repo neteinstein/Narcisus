@@ -1,0 +1,467 @@
+[
+  {
+    "id": "casamentos",
+    "title": "Casamentos",
+    "intro": "Cerimónias, mesas de honra e bouquets pensados ao pormenor, do altar ao último brinde.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Mesa dos noivos com arranjo corrido de rosas e lírios brancos"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Mesa de honra com cascata de rosas em tons de pêssego"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Letras “AMOR” sobre mesa de vidro com arranjos de rosas e tulipas"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Arco de cerimónia com tecidos brancos e passadeira floral no jardim"
+      },
+      {
+        "file": "05.jpg",
+        "alt": "Mesa de honra branca com cortinados e janelas sobre o jardim"
+      },
+      {
+        "file": "06.jpg",
+        "alt": "Cerimónia ao ar livre com passadeira vermelha e corações coloridos"
+      },
+      {
+        "file": "07.jpg",
+        "alt": "Mesa de cerimónia civil no jardim, rodeada de vasos com flores"
+      },
+      {
+        "file": "08.jpg",
+        "alt": "Cerimónia com cadeiras forradas, laços vermelhos e arco de flores"
+      },
+      {
+        "file": "09.jpg",
+        "alt": "Arco de balões vermelhos e marfim com corações “Just Married”"
+      },
+      {
+        "file": "10.jpg",
+        "alt": "Coração de balões a flutuar na piscina"
+      },
+      {
+        "file": "11.jpg",
+        "alt": "Jardim decorado com colunas de balões e cerimónia junto à piscina"
+      },
+      {
+        "file": "12.jpg",
+        "alt": "Mesa dos noivos com grinalda de flores vermelhas"
+      },
+      {
+        "file": "13.jpg",
+        "alt": "Mesa de honra com grinalda verde e flores"
+      },
+      {
+        "file": "14.jpg",
+        "alt": "Mesa de honra com arranjo de lírios e antúrios"
+      },
+      {
+        "file": "15.jpg",
+        "alt": "Mesa de honra com arranjo comprido de flores amarelas"
+      },
+      {
+        "file": "16.jpg",
+        "alt": "Noiva com bouquet de rosas brancas"
+      },
+      {
+        "file": "17.jpg",
+        "alt": "Bouquet de noiva com jarros e jasmim sobre vestido branco"
+      },
+      {
+        "file": "18.jpg",
+        "alt": "Noiva com vestido cor de bronze"
+      },
+      {
+        "file": "19.jpg",
+        "alt": "Retrato de noiva com trança e vestido bordado"
+      },
+      {
+        "file": "20.jpg",
+        "alt": "Bolo de noivos decorado, diante da mesa de honra"
+      },
+      {
+        "file": "21.jpg",
+        "alt": "Placar de distribuição das mesas"
+      }
+    ]
+  },
+  {
+    "id": "salas",
+    "title": "Decoração de Salas",
+    "intro": "Salas e tendas transformadas para cada celebração, com a luz, as cores e as flores certas.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Tenda com candeeiros de ferro, toalhas brancas e verde-escuro"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Pátio com fonte decorada com flores e velas, rodeada de mesas"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Vista de cima de pátio com fonte florida e mesas redondas"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Sala com mesas cor de pêssego e centros de rosas laranja"
+      },
+      {
+        "file": "05.jpg",
+        "alt": "Sala com colunas e mesas postas com copos âmbar"
+      },
+      {
+        "file": "06.jpg",
+        "alt": "Mesa redonda com guardanapos em leque, numa sala com colunas"
+      },
+      {
+        "file": "07.jpg",
+        "alt": "Sala de banquete com cadeiras de madeira e centros florais"
+      },
+      {
+        "file": "08.jpg",
+        "alt": "Sala com lareira de pedra e cestos de lembranças"
+      },
+      {
+        "file": "09.jpg",
+        "alt": "Mesas postas junto a parede de pedra"
+      },
+      {
+        "file": "10.jpg",
+        "alt": "Sala branca com cadeiras forradas e laços lilás"
+      },
+      {
+        "file": "11.jpg",
+        "alt": "Sala de paredes de pedra com mesas em tons de rosa"
+      },
+      {
+        "file": "12.jpg",
+        "alt": "Tenda decorada em verde e branco com candeeiros"
+      },
+      {
+        "file": "13.jpg",
+        "alt": "Tenda com mesas em vermelho e branco e arranjos de flores"
+      },
+      {
+        "file": "14.jpg",
+        "alt": "Tenda com cadeiras forradas e laços bordô"
+      },
+      {
+        "file": "15.jpg",
+        "alt": "Sala com cadeiras forradas e laços lilás"
+      },
+      {
+        "file": "16.jpg",
+        "alt": "Sala com mesas brancas, toalhas lilás e arranjo de flores"
+      },
+      {
+        "file": "17.jpg",
+        "alt": "Sala com mesas de toalha branca e cadeiras de madeira"
+      },
+      {
+        "file": "18.jpg",
+        "alt": "Mesas com copos vermelhos e arranjos de rosas vermelhas e brancas"
+      }
+    ]
+  },
+  {
+    "id": "mesas",
+    "title": "Mesas & Pormenores",
+    "intro": "Centros de mesa, flores naturais e mise-en-place a condizer com cada evento.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Centro de mesa alto em taça de vidro com rosas brancas e cor-de-rosa"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Mesa redonda com copos âmbar e arranjo floral elevado"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Arranjo suspenso de rosas e folhagem sobre mesas brancas"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Centro de mesa com rosas laranja, velas e número de mesa"
+      },
+      {
+        "file": "05.jpg",
+        "alt": "Arranjo de rosas amarelas em taça dourada"
+      },
+      {
+        "file": "06.jpg",
+        "alt": "Copo vermelho em relevo e centro de mesa de rosas em taça prateada"
+      },
+      {
+        "file": "07.jpg",
+        "alt": "Mesa com copos vermelhos e centro de rosas, numa tenda com lustre"
+      },
+      {
+        "file": "08.jpg",
+        "alt": "Mesa branca com copos rosa e centro de ramos altos"
+      },
+      {
+        "file": "09.jpg",
+        "alt": "Lugar posto em vermelho e branco com bagas e número de mesa"
+      },
+      {
+        "file": "10.jpg",
+        "alt": "Pormenor de copos âmbar e cristal na mesa"
+      },
+      {
+        "file": "11.jpg",
+        "alt": "Mesa cor de pêssego com sousplats dourados e rosas vermelhas"
+      },
+      {
+        "file": "12.jpg",
+        "alt": "Mesas em vermelho e branco com cadeiras forradas"
+      },
+      {
+        "file": "13.jpg",
+        "alt": "Mesa com copos verdes e arranjo de flores"
+      },
+      {
+        "file": "14.jpg",
+        "alt": "Mesa com copos verdes, laços e lírios amarelos"
+      },
+      {
+        "file": "15.jpg",
+        "alt": "Mesa posta em branco com arranjo floral"
+      },
+      {
+        "file": "16.jpg",
+        "alt": "Mesa em azul e amarelo junto a lareira"
+      },
+      {
+        "file": "17.jpg",
+        "alt": "Mesa em tons de bege com guardanapos dobrados"
+      },
+      {
+        "file": "18.jpg",
+        "alt": "Mesa infantil com balões coloridos"
+      }
+    ]
+  },
+  {
+    "id": "buffets",
+    "title": "Buffets & Sabores",
+    "intro": "Buffets de frios, mariscos e fruta trabalhada, e a cozinha tradicional da casa.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Buffet de fruta com escultura central"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Buffet de fruta com melancias esculpidas"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Mesa de fruta junto a janela com toalha amarela"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Buffet de fruta numa tenda decorada a vermelho"
+      },
+      {
+        "file": "05.jpg",
+        "alt": "Buffet de fruta com ananases esculpidos"
+      },
+      {
+        "file": "06.jpg",
+        "alt": "Buffet de queijos e enchidos com arranjo de flores"
+      },
+      {
+        "file": "07.jpg",
+        "alt": "Mesa redonda de fruta com toalha lilás"
+      },
+      {
+        "file": "08.jpg",
+        "alt": "Buffet de fruta em taças altas sobre tecido lilás"
+      },
+      {
+        "file": "09.jpg",
+        "alt": "Travessa de fruta com morangos, kiwi e laranja"
+      },
+      {
+        "file": "10.jpg",
+        "alt": "Travessa de fruta com ananás, papaia e morangos"
+      },
+      {
+        "file": "11.jpg",
+        "alt": "Travessa de melão com morangos e laranja"
+      },
+      {
+        "file": "12.jpg",
+        "alt": "Flor de ananás, laranja e morangos"
+      },
+      {
+        "file": "13.jpg",
+        "alt": "Travessa de morangos rodeados de kiwi"
+      },
+      {
+        "file": "14.jpg",
+        "alt": "Travessa de papaia com uvas e ananás"
+      },
+      {
+        "file": "15.jpg",
+        "alt": "Travessa de laranja e papaia"
+      },
+      {
+        "file": "16.jpg",
+        "alt": "Composição de fruta em forma de estrela"
+      },
+      {
+        "file": "17.jpg",
+        "alt": "Buffet de frios com arranjo floral"
+      },
+      {
+        "file": "18.jpg",
+        "alt": "Buffet de frios com flores e azulejos ao fundo"
+      },
+      {
+        "file": "19.jpg",
+        "alt": "Buffet de queijos, pão e vinho"
+      },
+      {
+        "file": "20.jpg",
+        "alt": "Cascata de camarão"
+      },
+      {
+        "file": "21.jpg",
+        "alt": "Buffet de marisco num barco de madeira"
+      },
+      {
+        "file": "22.jpg",
+        "alt": "Caçoilas de barro com arroz de marisco"
+      },
+      {
+        "file": "23.jpg",
+        "alt": "Travessa decorada de marisco"
+      },
+      {
+        "file": "24.jpg",
+        "alt": "Travessas de carne com batata e ervilhas"
+      },
+      {
+        "file": "25.jpg",
+        "alt": "Bolo-Rei caseiro com frutas cristalizadas e açúcar em pó"
+      }
+    ]
+  },
+  {
+    "id": "flores",
+    "title": "Arranjos Florais",
+    "intro": "Bouquets e arranjos de flores naturais, feitos à medida.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Bouquet branco com tulipas, crisântemos e verdes"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Bouquet branco e verde com brunia"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Bouquet de rosas brancas"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Arranjo branco e verde com antúrio e gérberas"
+      },
+      {
+        "file": "05.jpg",
+        "alt": "Bouquet de rosas vermelhas, gérbera e crisântemos"
+      },
+      {
+        "file": "06.jpg",
+        "alt": "Bouquet com jarros brancos e amaranto"
+      },
+      {
+        "file": "07.jpg",
+        "alt": "Arranjo de proteas, antúrios e hipericão"
+      },
+      {
+        "file": "08.jpg",
+        "alt": "Arranjo tropical com estrelícias e antúrios"
+      },
+      {
+        "file": "09.jpg",
+        "alt": "Bouquet redondo de tulipas e crisântemos brancos"
+      },
+      {
+        "file": "10.jpg",
+        "alt": "Bouquet verde de crisântemos e cravos"
+      },
+      {
+        "file": "11.jpg",
+        "alt": "Arranjo de antúrios vermelhos e protea"
+      },
+      {
+        "file": "12.jpg",
+        "alt": "Bouquet de rosas, gérberas e lírios em tons de rosa"
+      },
+      {
+        "file": "13.jpg",
+        "alt": "Arranjo de antúrio branco e ranúnculos"
+      }
+    ]
+  },
+  {
+    "id": "lembrancas",
+    "title": "Lembranças & Convites",
+    "intro": "Pequenas lembranças para os convidados e convites feitos à mão.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Lembranças: velas, frascos de canela e compota"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Lembranças em saquinhos de linho e caixas com laços"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Lembranças de barro pintado: bilhas, frutos, sol e lua"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Lembranças com espigas e jarro"
+      },
+      {
+        "file": "05.jpg",
+        "alt": "Convites em pergaminho e envelopes coloridos"
+      }
+    ]
+  },
+  {
+    "id": "eventos",
+    "title": "Eventos & Equipa",
+    "intro": "Jantares de empresa e festas servidos pela nossa equipa de sala e cozinha.",
+    "images": [
+      {
+        "file": "01.jpg",
+        "alt": "Sala de jantar de empresa com palco iluminado e candelabros"
+      },
+      {
+        "file": "02.jpg",
+        "alt": "Sala de eventos em luz azul com mesas alinhadas até ao palco"
+      },
+      {
+        "file": "03.jpg",
+        "alt": "Espumante a ser servido numa fila de taças sob luz azul"
+      },
+      {
+        "file": "04.jpg",
+        "alt": "Equipa de sala e de cozinha da Narcisu’s"
+      }
+    ]
+  }
+]

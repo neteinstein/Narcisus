@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 
 interface Props {
@@ -9,11 +9,16 @@ interface Props {
   images: { src: ImageMetadata; alt: string }[];
 }
 const { id, title, intro, images } = Astro.props;
+
+// Versão grande para a vista ampliada (lightbox).
+const grandes = await Promise.all(
+  images.map((img) => getImage({ src: img.src, width: Math.min(1600, img.src.width), format: 'webp' })),
+);
 ---
 
 <section class="topic" aria-labelledby={`${id}-title`}>
   <header class="topic-head">
-    <h3 id={`${id}-title`}>{title}</h3>
+    <h3 id={`${id}-title`}>{title} <span class="count">{images.length} fotografias</span></h3>
     <p>{intro}</p>
   </header>
 
@@ -22,15 +27,13 @@ const { id, title, intro, images } = Astro.props;
     <ul class="track" data-track tabindex="0">
       {images.map((img, i) => (
         <li class="slide" aria-roledescription="diapositivo" aria-label={`${i + 1} de ${images.length}`}>
-          <button type="button" class="zoom" data-zoom aria-label={`Ampliar: ${img.alt}`}>
-            <Image src={img.src} alt={img.alt} widths={[320, 480, 640]} sizes="(max-width: 640px) 80vw, 340px" loading="lazy" />
+          <button type="button" class="zoom" data-zoom data-full={grandes[i].src} aria-label={`Ampliar: ${img.alt}`}>
+            <Image src={img.src} alt={img.alt} widths={[320, 480, 720]} sizes="(max-width: 640px) 80vw, 340px" loading="lazy" />
           </button>
         </li>
       ))}
     </ul>
     <button class="nav next" type="button" data-next aria-label="Imagem seguinte">›</button>
-    <div class="dots" data-dots aria-hidden="true">
-      {images.map(() => <span></span>)}
-    </div>
+    <div class="progress" aria-hidden="true"><span data-bar></span></div>
   </div>
 </section>
