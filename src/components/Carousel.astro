@@ -1,0 +1,36 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  id: string;
+  title: string;
+  intro: string;
+  images: { src: ImageMetadata; alt: string }[];
+}
+const { id, title, intro, images } = Astro.props;
+---
+
+<section class="topic" aria-labelledby={`${id}-title`}>
+  <header class="topic-head">
+    <h3 id={`${id}-title`}>{title}</h3>
+    <p>{intro}</p>
+  </header>
+
+  <div class="carousel" data-carousel aria-roledescription="carrossel" aria-label={title}>
+    <button class="nav prev" type="button" data-prev aria-label="Imagem anterior">‹</button>
+    <ul class="track" data-track tabindex="0">
+      {images.map((img, i) => (
+        <li class="slide" aria-roledescription="diapositivo" aria-label={`${i + 1} de ${images.length}`}>
+          <button type="button" class="zoom" data-zoom aria-label={`Ampliar: ${img.alt}`}>
+            <Image src={img.src} alt={img.alt} widths={[320, 480, 640]} sizes="(max-width: 640px) 80vw, 340px" loading="lazy" />
+          </button>
+        </li>
+      ))}
+    </ul>
+    <button class="nav next" type="button" data-next aria-label="Imagem seguinte">›</button>
+    <div class="dots" data-dots aria-hidden="true">
+      {images.map(() => <span></span>)}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,124 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Carousel from '../components/Carousel.astro';
+import { topics } from '../data/portfolio';
+import hero from '../assets/hero.jpg';
+
+const year = new Date().getFullYear();
+---
+
+<Base
+  title="Narcisu's — Catering & Decoração"
+  description="Narcisu's, marca registada em catering e decoração de eventos. Atividade temporariamente em pausa — voltamos diferentes em breve."
+>
+  <header class="site-header">
+    <a class="brand" href="#topo">Narcisu's</a>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <Image src={hero} alt="" class="hero-bg" widths={[640]} loading="eager" aria-hidden="true" />
+      <div class="hero-inner">
+        <p class="eyebrow">Catering &amp; Decoração</p>
+        <h1>Narcisu's</h1>
+        <p class="tagline">Sonhas? A Narcisu's concretiza!</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span> Atividade temporariamente em pausa — voltamos diferentes em breve.</p>
+        <a class="btn" href="#portfolio">Ver portfólio</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="about">
+      <div class="wrap narrow">
+        <h2>Sobre nós</h2>
+        <p>
+          A Narcisu's é uma marca registada de catering e decoração. Durante vários anos
+          preparámos casamentos, batizados, jantares de empresa e festas de família,
+          cuidando de tudo — da cozinha às flores, da mise-en-place à mesa de honra.
+        </p>
+        <p>
+          Neste momento a nossa atividade está em pausa. Estamos a preparar um regresso
+          diferente; até lá, deixamos aqui alguns dos momentos que tivemos o privilégio de criar.
+        </p>
+        <ul class="services">
+          <li><strong>Catering</strong><span>Menus para eventos sociais e empresariais</span></li>
+          <li><strong>Decoração</strong><span>Arranjos florais, centros de mesa e cerimónias</span></li>
+          <li><strong>Organização</strong><span>Acompanhamento do evento do início ao fim</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <div class="wrap">
+        <h2>Portfólio</h2>
+        {topics.map((t) => <Carousel {...t} />)}
+      </div>
+    </section>
+
+    <section id="contactos" class="contact">
+      <div class="wrap narrow">
+        <h2>Contactos</h2>
+        <p>Apesar da pausa, continuamos contactáveis.</p>
+        <dl>
+          <div><dt>E-mail</dt><dd><a href="mailto:geral@narcisus.pt">geral@narcisus.pt</a></dd></div>
+          <div><dt>Telemóvel</dt><dd><a href="tel:+351967422205">967 422 205</a> <small>(Maria do Céu Vicente)</small></dd></div>
+        </dl>
+        <p class="social">
+          <a href="https://www.facebook.com/bynarcisus" rel="noopener" target="_blank">Facebook</a>
+          <a href="https://www.instagram.com/empresa_narcisus/" rel="noopener" target="_blank">Instagram</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© {year} Narcisu's — marca registada.</footer>
+
+  <dialog class="lightbox" data-lightbox aria-label="Imagem ampliada">
+    <form method="dialog"><button class="close" aria-label="Fechar">×</button></form>
+    <img alt="" data-lightbox-img />
+  </dialog>
+
+  <script>
+    document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((c) => {
+      const track = c.querySelector<HTMLElement>('[data-track]')!;
+      const slides = Array.from(track.children) as HTMLElement[];
+      const dots = Array.from(c.querySelectorAll<HTMLElement>('[data-dots] span'));
+      const step = () => (slides[0]?.getBoundingClientRect().width ?? 300) + 16;
+      const go = (dir: number) => {
+        const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+        if (dir > 0 && atEnd) track.scrollTo({ left: 0, behavior: 'smooth' });
+        else if (dir < 0 && track.scrollLeft <= 4) track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+        else track.scrollBy({ left: dir * step(), behavior: 'smooth' });
+      };
+      c.querySelector('[data-prev]')!.addEventListener('click', () => go(-1));
+      c.querySelector('[data-next]')!.addEventListener('click', () => go(1));
+      track.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      });
+      const update = () => {
+        const i = Math.round(track.scrollLeft / step());
+        dots.forEach((d, k) => d.classList.toggle('on', k === Math.min(i, dots.length - 1)));
+      };
+      track.addEventListener('scroll', update, { passive: true });
+      update();
+    });
+
+    const box = document.querySelector<HTMLDialogElement>('[data-lightbox]')!;
+    const big = box.querySelector<HTMLImageElement>('[data-lightbox-img]')!;
+    document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const img = b.querySelector('img')!;
+        big.src = img.currentSrc || img.src;
+        big.alt = img.alt;
+        box.showModal();
+      }),
+    );
+    box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  </script>
+</Base>
